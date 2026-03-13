@@ -3,7 +3,7 @@ import { Link, Routes, Route } from "react-router-dom";
 
 import Home from "./Home"
 import Registration from "./Registration"
-import APIDemo from "./APIdemo"
+import APIDemo from "./APIDemo"
 import Display from "./Display"
 import NotFound from "./NotFound";
 import './navbar.css'
