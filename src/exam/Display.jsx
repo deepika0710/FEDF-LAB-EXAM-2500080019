@@ -10,7 +10,7 @@ function Display() {
   },[]);
 
   return (
-    <div>
+    <div className="page">
 
       <h2>Registered Departments</h2>
 

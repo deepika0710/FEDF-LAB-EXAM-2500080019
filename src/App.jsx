@@ -5,6 +5,8 @@ import { useState } from 'react'
 //import './App.css'
 
 import NavBar from "./exam/NavBar";
+import './style.css'
+
 
 function App(){
   return(

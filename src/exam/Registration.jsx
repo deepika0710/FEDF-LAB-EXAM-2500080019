@@ -35,7 +35,7 @@ function Registration() {
   }
 
   return (
-    <div>
+    <div className="page">
       <h2>Department Registration</h2>
 
       <form onSubmit={handleSubmit}>

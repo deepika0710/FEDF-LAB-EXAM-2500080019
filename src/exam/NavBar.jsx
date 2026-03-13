@@ -6,6 +6,7 @@ import Registration from "./Registration"
 import APIDemo from "./APIdemo"
 import Display from "./Display"
 import NotFound from "./NotFound";
+import './navbar.css'
 
 
 
@@ -17,8 +18,8 @@ function NavBar() {
 
       <nav>
         <Link to="/">Home</Link> | 
-        <Link to="/registration">Registration</Link> | 
-        <Link to="/display">Display</Link> | 
+        <Link to="/registration">Add Department</Link> | 
+        <Link to="/display">Display Departments</Link> | 
         <Link to="/api">API Demo</Link>
       </nav>
 
