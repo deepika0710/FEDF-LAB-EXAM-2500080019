@@ -5,6 +5,7 @@ import Home from "./Home"
 import Registration from "./Registration"
 import APIDemo from "./APIdemo"
 import Display from "./Display"
+import NotFound from "./NotFound";
 
 
 
@@ -26,10 +27,11 @@ function NavBar() {
         <Route path="/registration" element={<Registration/>}/>
         <Route path="/display" element={<Display/>}/>
         <Route path="/api" element={<APIDemo/>}/>
+        <Route path="*" element={<NotFound/>}/>
       </Routes>
 
     </div>
   );
 }
 
-export default NavBar;
+export default NavBar
